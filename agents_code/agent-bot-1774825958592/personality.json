@@ -1,0 +1,6 @@
+{
+  "name": "Research Agent",
+  "description": "Scrapes full articles, resolves contradictions, builds knowledge graph",
+  "responsibility": "Deep web scraping, fact extraction, knowledge map construction",
+  "tools": "Custom"
+}

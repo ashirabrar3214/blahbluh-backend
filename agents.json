@@ -1,0 +1,101 @@
+[
+  {
+    "id": "agent-bot-1774825958592",
+    "name": "Research Agent",
+    "description": "Scrapes full articles, resolves contradictions, builds knowledge graph",
+    "brain": "gemini-2.0-flash",
+    "channel": "iMessage",
+    "workingDir": "D:\\New folder",
+    "permissions": [
+      "scrape website",
+      "recursive verification",
+      "knowledge graph construction"
+    ],
+    "tools": "Custom",
+    "responsibility": "Deep web scraping, fact extraction, knowledge map construction",
+    "agentType": "master",
+    "specialRole": "deep-web-researcher",
+    "userEffort": 10,
+    "humanExpertise": 10,
+    "projectSize": "small",
+    "x": 217.0,
+    "y": 235.0,
+    "connections": [
+      "agent-bot-1774825958594",
+      "agent-bot-1774825958595"
+    ]
+  },
+  {
+    "id": "agent-bot-1774825958594",
+    "name": "Synthesis Agent",
+    "description": "Reads knowledge map, analyzes findings, writes analytical report",
+    "brain": "gemini-3.0-pro",
+    "channel": "Direct",
+    "workingDir": "",
+    "permissions": [
+      "content synthesis",
+      "insight generation",
+      "narrative composition"
+    ],
+    "tools": "Custom",
+    "responsibility": "Phase 2: Analyze knowledge map, identify gaps, write report with citations",
+    "agentType": "worker",
+    "specialRole": "synthesis",
+    "userEffort": 8,
+    "humanExpertise": 7,
+    "projectSize": "small",
+    "x": 571.0,
+    "y": 88.0,
+    "connections": [
+      "agent-bot-1774825958597"
+    ]
+  },
+  {
+    "id": "agent-bot-1774825958595",
+    "name": "Visual Analyst",
+    "description": "Extracts critical metrics and produces elegant charts from the knowledge graph",
+    "brain": "gemini-3.1-pro-preview",
+    "channel": "Direct",
+    "workingDir": "",
+    "permissions": [
+      "data visualization",
+      "metric extraction",
+      "pattern detection"
+    ],
+    "tools": "Custom",
+    "responsibility": "Phase 3: Analyze graph for numerical events, timelines, and generate visual charts",
+    "agentType": "worker",
+    "specialRole": "visual-analyst",
+    "userEffort": 1,
+    "humanExpertise": 5,
+    "projectSize": "small",
+    "x": 563.0,
+    "y": 290.0,
+    "connections": [
+      "agent-bot-1774825958597"
+    ]
+  },
+  {
+    "id": "agent-bot-1774825958597",
+    "name": "PDF Generator",
+    "description": "Compiles text analysis and visual charts into a polished PDF report",
+    "brain": "gemini-2.0-flash",
+    "channel": "Direct",
+    "workingDir": "",
+    "permissions": [
+      "pdf generation",
+      "content formatting",
+      "image embedding"
+    ],
+    "tools": "Custom",
+    "responsibility": "Phase 4: Generate final combined, formatted PDF from analysis components",
+    "agentType": "worker",
+    "specialRole": "pdf-generation",
+    "userEffort": 1,
+    "humanExpertise": 5,
+    "projectSize": "small",
+    "x": 919.0,
+    "y": 229.0,
+    "connections": []
+  }
+]

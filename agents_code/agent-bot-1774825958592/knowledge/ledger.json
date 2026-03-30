@@ -1,0 +1,19 @@
+{
+  "session_id": "hitl_1774900074",
+  "goal": "hey",
+  "current_phase": "DONE",
+  "understanding": {},
+  "phase_history": [
+    {
+      "phase": "DONE",
+      "timestamp": "2026-03-30T14:47:57Z",
+      "summary": "Trivial: trivial"
+    }
+  ],
+  "user_steers": [],
+  "options_presented": [],
+  "outputs_written": [],
+  "gaps": [],
+  "gather_cycles_completed": 0,
+  "max_gather_cycles": 10
+}
